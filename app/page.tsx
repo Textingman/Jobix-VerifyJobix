@@ -47,11 +47,11 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center">
           <h1 className="text-5xl font-extrabold text-gray-900 sm:text-6xl md:text-7xl">
-            AI-Powered Follow-Up
-            <span className="block text-gray-900">Automate Customer Engagement</span>
+            AI-Powered Check-In
+            <span className="block text-gray-900">Secure User Authentication</span>
           </h1>
           <p className="mt-6 max-w-2xl mx-auto text-xl text-gray-600">
-            Leverage AI to automatically follow up with customers. Turn abandoned interactions into completed engagement with intelligent, AI-driven follow-up campaigns.
+            Leverage AI to verify and authenticate users with intelligent check-in systems. Ensure secure, seamless identity verification with advanced AI-driven authentication technology.
           </p>
           <div className="mt-10 flex justify-center gap-4">
             <Link
@@ -75,7 +75,7 @@ export default function HomePage() {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900">Why Choose Jobix?</h2>
           <p className="mt-4 text-xl text-gray-600">
-            Trusted by businesses to re-engage customers and drive engagement
+            Trusted by businesses for secure AI-powered user verification and authentication
           </p>
         </div>
 
@@ -86,10 +86,10 @@ export default function HomePage() {
               <CheckCircle className="w-12 h-12 text-gray-900" />
             </div>
             <h3 className="text-xl font-semibold text-gray-900 text-center mb-3">
-              AI-Powered Follow-Ups
+              AI-Powered Verification
             </h3>
             <p className="text-gray-600 text-center">
-              AI automatically reaches out to users who haven't completed their journey, bringing them back with personalized follow-up messages.
+              AI automatically verifies user identity through advanced biometric and behavioral analysis, ensuring secure and accurate authentication in real-time.
             </p>
           </div>
 
@@ -99,10 +99,10 @@ export default function HomePage() {
               <Zap className="w-12 h-12 text-gray-900" />
             </div>
             <h3 className="text-xl font-semibold text-gray-900 text-center mb-3">
-              AI-Optimized Timing
+              Smart Check-In System
             </h3>
             <p className="text-gray-600 text-center">
-              AI determines the perfect moment to send messages, maximizing engagement and response rates with intelligent scheduling.
+              AI streamlines the check-in process with intelligent recognition and validation, reducing wait times and enhancing security with seamless user experiences.
             </p>
           </div>
 
@@ -112,10 +112,10 @@ export default function HomePage() {
               <Users className="w-12 h-12 text-gray-900" />
             </div>
             <h3 className="text-xl font-semibold text-gray-900 text-center mb-3">
-              AI-Generated Messaging
+              Multi-Factor Authentication
             </h3>
             <p className="text-gray-600 text-center">
-              AI crafts personalized outreach campaigns that resonate with your users and drive meaningful interactions at scale.
+              AI enhances security with intelligent multi-factor authentication, combining biometrics, behavioral patterns, and contextual data for robust user verification.
             </p>
           </div>
         </div>
@@ -127,7 +127,7 @@ export default function HomePage() {
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900">How It Works</h2>
             <p className="mt-4 text-xl text-gray-600">
-              Automated outreach that drives real results
+              Intelligent authentication that ensures security and convenience
             </p>
           </div>
 
@@ -136,25 +136,25 @@ export default function HomePage() {
             <div className="space-y-12">
               {/* Solution 1 */}
               <div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">AI Calling</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Biometric Verification</h3>
                 <p className="text-lg text-gray-600 leading-relaxed">
-                  AI-powered voice agents automatically call customers with natural, human-like interactions. Follow up on inquiries, answer questions, and schedule appointments 24/7 without human intervention.
+                  AI-powered biometric verification uses facial recognition, voice analysis, and fingerprint scanning to authenticate users instantly. Ensure secure access with advanced identity verification technology that works 24/7.
                 </p>
               </div>
 
               {/* Solution 2 */}
               <div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Form Recovery</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Smart Check-In</h3>
                 <p className="text-lg text-gray-600 leading-relaxed">
-                  Automatically recover abandoned forms with intelligent AI follow-up. Our system detects incomplete submissions and reaches out via calls or messages to bring customers back to complete their applications.
+                  Streamline user check-in with intelligent AI recognition. Our system automatically identifies and verifies users as they arrive, reducing wait times and enhancing security with contactless authentication.
                 </p>
               </div>
 
               {/* Solution 3 */}
               <div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">AI Support</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Continuous Authentication</h3>
                 <p className="text-lg text-gray-600 leading-relaxed">
-                  Provide instant, intelligent customer support with AI agents that handle inquiries, answer questions, and resolve issues through natural interactions. Scale your support without adding headcount.
+                  Monitor and verify user identity continuously throughout their session with AI-powered behavioral analysis. Detect anomalies and prevent unauthorized access in real-time with intelligent security monitoring.
                 </p>
               </div>
             </div>
@@ -178,10 +178,10 @@ export default function HomePage() {
         <div className="bg-gray-900 rounded-2xl shadow-2xl overflow-hidden">
           <div className="px-6 py-16 sm:px-12 sm:py-20 text-center">
             <h2 className="text-4xl font-bold text-white mb-6">
-              Ready to Boost Your Engagement?
+              Ready to Secure Your Platform?
             </h2>
             <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-              Join businesses that trust Jobix to leverage AI for automated follow-up and drive meaningful interactions.
+              Join businesses that trust Jobix to leverage AI for secure user authentication and intelligent check-in systems.
             </p>
             <Link
               href="/signup"
@@ -200,7 +200,7 @@ export default function HomePage() {
             <div>
               <h3 className="text-xl font-bold mb-4">Jobix</h3>
               <p className="text-gray-400">
-                AI-powered follow-up that drives results.
+                AI-powered authentication that ensures security.
               </p>
             </div>
             <div>

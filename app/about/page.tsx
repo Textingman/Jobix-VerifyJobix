@@ -43,7 +43,7 @@ export default function AboutPage() {
             About Jobix
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            We're building the future of automated customer outreach, helping businesses re-engage users and drive meaningful interactions through SMS.
+            We're building the future of AI-powered authentication, helping businesses verify users and ensure secure access through intelligent check-in systems.
           </p>
         </div>
       </section>
@@ -53,27 +53,27 @@ export default function AboutPage() {
         <div className="bg-white rounded-xl shadow-lg p-8 md:p-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Mission</h2>
           <p className="text-lg text-gray-600 mb-4">
-            Jobix was created to solve a critical problem: businesses lose customers during the engagement process. We help you automatically re-engage users who abandon forms, forget to complete documents, or go inactive.
+            Jobix was created to solve a critical problem: businesses need secure, efficient ways to verify and authenticate users. We help you automatically verify user identity through advanced AI-powered biometric and behavioral analysis.
           </p>
           <p className="text-lg text-gray-600 mb-8">
-            Traditional follow-up methods like email often go unnoticed. We've built a platform that reaches customers directly on their mobile devices through SMS, driving them back to complete their journey.
+            Traditional authentication methods are often cumbersome and insecure. We've built a platform that uses cutting-edge AI technology to provide seamless, secure user verification and check-in experiences.
           </p>
 
           <h2 className="text-3xl font-bold text-gray-900 mb-6">What We Do</h2>
           <p className="text-lg text-gray-600 mb-4">
-            Jobix provides an automated SMS outreach platform that helps businesses recover abandoned interactions and drive customer engagement. Our service includes:
+            Jobix provides an AI-powered authentication platform that helps businesses verify users and secure access through intelligent check-in systems. Our service includes:
           </p>
           <ul className="list-disc list-inside text-lg text-gray-600 mb-8 space-y-2">
-            <li>Automated follow-up campaigns for abandoned forms</li>
-            <li>Document completion reminders via SMS</li>
-            <li>Intelligent timing and scheduling</li>
-            <li>Personalized messaging templates</li>
-            <li>Real-time engagement tracking and analytics</li>
+            <li>Biometric verification using facial recognition and fingerprint scanning</li>
+            <li>Smart check-in systems with contactless authentication</li>
+            <li>Continuous behavioral analysis and monitoring</li>
+            <li>Multi-factor authentication with AI enhancement</li>
+            <li>Real-time security alerts and anomaly detection</li>
           </ul>
 
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Choose Us</h2>
           <p className="text-lg text-gray-600 mb-4">
-            We understand that every abandoned interaction represents lost revenue. That's why we've built a platform that automatically reaches out to users at the perfect moment, bringing them back to complete their journey. Our team is dedicated to helping you maximize engagement through intelligent, automated outreach.
+            We understand that security and user experience are paramount. That's why we've built a platform that combines advanced AI technology with seamless authentication processes. Our team is dedicated to helping you protect your platform while providing frictionless user experiences through intelligent verification systems.
           </p>
 
           <h2 className="text-3xl font-bold text-gray-900 mb-6 mt-8">Our Address</h2>
@@ -89,10 +89,10 @@ export default function AboutPage() {
         <div className="bg-gray-900 rounded-2xl shadow-2xl overflow-hidden">
           <div className="px-6 py-16 sm:px-12 sm:py-20 text-center">
             <h2 className="text-4xl font-bold text-white mb-6">
-              Ready to Boost Your Engagement?
+              Ready to Secure Your Platform?
             </h2>
             <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-              Join businesses that trust Jobix to automate customer outreach and drive meaningful interactions.
+              Join businesses that trust Jobix to provide secure AI-powered authentication and intelligent check-in systems.
             </p>
             <Link
               href="/signup"
@@ -111,7 +111,7 @@ export default function AboutPage() {
             <div>
               <h3 className="text-xl font-bold mb-4">Jobix</h3>
               <p className="text-gray-400">
-                Automated customer outreach that drives results.
+                AI-powered authentication that ensures security.
               </p>
             </div>
             <div>
